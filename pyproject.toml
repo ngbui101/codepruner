@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codepruner"
+version = "0.1.0"
+description = "Offline C and C++ cleanup trials with compiler evidence"
+requires-python = ">=3.11"
+
+[project.scripts]
+codepruner = "codepruner:cli"
+
+[tool.setuptools]
+py-modules = ["codepruner"]

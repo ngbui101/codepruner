@@ -1,0 +1,8 @@
+{
+  "cleanup_dirs": ["src"],
+  "databases": ["build/compile_commands.json"],
+  "configure": [["python3", "configure.py"]],
+  "build": [["g++", "-O2", "-c", "src/main.cpp", "-o", "build/main.o"], ["g++", "build/main.o", "-o", "build/sample"]],
+  "test": [["./build/sample"]],
+  "artifacts": ["build/sample"]
+}
